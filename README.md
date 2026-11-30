@@ -145,6 +145,10 @@ Everything runs comfortably within the **Vercel Free (Hobby) Plan**. After the
 first deploy, set the production URL in `src/lib/site-config.ts` (`url`) so
 absolute SEO links, OG images, the sitemap, and RSS feed resolve correctly.
 
+The contribution history on `/projects` needs a `GITHUB_TOKEN` environment
+variable (a fine-grained token with no extra permissions is enough). Without it
+the section is hidden. Locally: `GITHUB_TOKEN=$(gh auth token) npm run dev`.
+
 ## Future-proof architecture
 
 The structure is intentionally simple and ready to grow into:

@@ -35,7 +35,7 @@ export default function ContactPage() {
   ];
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
+    <div className="mx-auto max-w-4xl px-4 py-16">
       <PageHeader
         title="Contact"
         description="I'm open to conversations about AI infrastructure roles, consulting, and collaboration. The best way to reach me is by email or LinkedIn."

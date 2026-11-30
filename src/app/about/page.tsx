@@ -119,7 +119,7 @@ export default function AboutPage() {
   const tagCounts = getTagCounts();
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
+    <div className="mx-auto max-w-4xl px-4 py-16">
       <PageHeader title="About" />
 
       <section className="prose prose-neutral mt-8 dark:prose-invert">

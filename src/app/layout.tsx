@@ -82,7 +82,15 @@ export default function RootLayout({
         >
           <div className="flex min-h-screen flex-col">
             <Header />
-            <main className="flex-1">{children}</main>
+            <main className="relative isolate flex-1">
+              {/* Soft accent glow behind each page title, clipped so it never scrolls the page sideways. */}
+              <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[40rem] overflow-hidden">
+                <div className="relative mx-auto h-full max-w-4xl px-4">
+                  <div className="accent-glow absolute -left-48 -top-48 h-[36rem] w-[56rem]" />
+                </div>
+              </div>
+              {children}
+            </main>
             <Footer />
           </div>
           <Analytics />
