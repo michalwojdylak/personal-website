@@ -5,7 +5,7 @@ import { SocialLinks } from "@/components/social-links";
 export function Footer() {
   return (
     <footer className="mt-16 border-t border-border">
-      <div className="mx-auto flex max-w-3xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto flex max-w-4xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between">
         <div className="space-y-1">
           <p className="text-sm font-medium">{siteConfig.name}</p>
           <p className="text-sm text-muted-foreground">{siteConfig.role}</p>
@@ -33,7 +33,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-border">
-        <div className="mx-auto max-w-3xl px-4 py-4">
+        <div className="mx-auto max-w-4xl px-4 py-4">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} {siteConfig.name}. Built with Next.js,
             TypeScript & Tailwind CSS.

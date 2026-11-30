@@ -59,6 +59,28 @@
   .prose h4:hover .anchor {
     @apply opacity-100;
   }
+
+  /* Soft accent glow behind each page title, fading out fully before its edges. */
+  .accent-glow {
+    background: radial-gradient(closest-side, hsl(var(--accent) / 0.1), transparent);
+  }
+
+  .dark .accent-glow {
+    background: radial-gradient(closest-side, hsl(var(--accent) / 0.14), transparent);
+  }
+}
+
+/* Theme toggle: the new theme is revealed by a clip-path animation in
+   theme-toggle.tsx, so turn off the default cross-fade. The snapshot layer
+   lets clicks through, so the toggle keeps working mid-animation. */
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }
 
 /* Syntax highlighting (rehype-pretty-code + Shiki dual themes). */

@@ -16,7 +16,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto flex h-16 max-w-3xl items-center justify-between px-4">
+      <div className="mx-auto flex h-16 max-w-4xl items-center justify-between px-4">
         <Link
           href="/"
           className="font-mono text-sm font-semibold tracking-tight transition-colors hover:text-accent"
@@ -75,7 +75,7 @@ export function Header() {
 
       {open && (
         <nav className="border-t border-border bg-background md:hidden">
-          <div className="mx-auto flex max-w-3xl flex-col px-4 py-2">
+          <div className="mx-auto flex max-w-4xl flex-col px-4 py-2">
             {siteConfig.nav.map((item) => (
               <Link
                 key={item.href}

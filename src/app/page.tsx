@@ -11,7 +11,7 @@ export default function HomePage() {
   const projects = getFeaturedProjects(3);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
+    <div className="mx-auto max-w-4xl px-4 py-16">
       {/* Hero */}
       <section className="space-y-6">
         <div className="space-y-3">

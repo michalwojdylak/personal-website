@@ -15,7 +15,7 @@ export default function BlogPage() {
   const tagCounts = getTagCounts();
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
+    <div className="mx-auto max-w-4xl px-4 py-16">
       <PageHeader
         title="Blog"
         description="Benchmarks and deep dives on LLM inference, retrieval, and serving models in production. Every post comes with the code to reproduce it."
